@@ -1,4 +1,4 @@
-<h1 align="center"> DAVIS KAVENUKE </h1>
+<h1 align="center"> MWAKA M'BAYA </h1>
 
 <p align="center">  
   <a href="https://github.com/ahmmikun">
