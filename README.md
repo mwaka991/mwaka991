@@ -70,6 +70,8 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=mwaka991&theme=gruvbox" alt="GitHub Streak" />
 </p>
-(https://user-badge.committers.top/tanzania_private/mwaka991.svg)](https://user-badge.committers.top/tanzania_private/mwaka991)
+
+<p align="center">
 
 [![committers.top badge](https://user-badge.committers.top/tanzania/USERNAME.svg)](https://user-badge.committers.top/tanzania/mwaka991)
+</p>
